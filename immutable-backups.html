@@ -976,6 +976,25 @@ button.share-btn.copied{
 }
 @media(max-width:480px){.nav .brand.cb-logo img{width:180px!important;max-width:calc(100vw - 120px)!important}}
 
+/* Full-width CyberBench site footer */
+body{min-height:100vh;display:flex;flex-direction:column}
+body > .article-page{flex:1 0 auto}
+body > .cb-site-footer{flex:0 0 auto;width:100%;margin:0;background:#0c1c2b;color:#94a9bc;border-top:1px solid #1b3043;padding:60px 0 12px;text-align:left;font-family:Inter,Arial,sans-serif}
+.cb-footer-inner{width:min(1200px,calc(100% - 48px));margin:0 auto}
+.cb-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;align-items:start;padding-bottom:50px}
+.cb-footer-logo{display:inline-flex;align-items:center;gap:9px;color:#dcecff;text-decoration:none;font-size:15px;font-weight:800;line-height:1.2}
+.cb-footer-logo > span > span{color:#5fa8e7}
+.cb-footer-brand p{max-width:270px;margin:18px 0 0;font-size:14px;line-height:1.65;color:#94a9bc}
+.cb-footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:17px}
+.cb-footer-column h2{margin:0 0 5px;font-size:13px;line-height:1.3;font-weight:800;letter-spacing:.07em;color:#f4f7fb}
+.cb-footer-column a{font-size:14px;line-height:1.3;color:#94a9bc;text-decoration:none}
+.cb-footer-bottom{border-top:1px solid #233447;padding-top:25px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px;color:#77899c;line-height:1.5}
+.cb-footer-bottom nav{display:flex;gap:20px;flex-wrap:wrap}
+.cb-footer-bottom a{color:inherit;text-decoration:none}
+.cb-site-footer a:hover,.cb-site-footer a:focus-visible{color:#7fc7ff}
+@media(max-width:800px){.cb-footer-grid{grid-template-columns:1fr 1fr;gap:36px}.cb-site-footer{padding-top:42px}}
+@media(max-width:480px){.cb-footer-inner{width:calc(100% - 32px)}.cb-footer-grid{grid-template-columns:1fr;gap:30px;padding-bottom:32px}.cb-footer-bottom{flex-direction:column;align-items:flex-start;gap:12px}.cb-footer-bottom nav{padding-right:70px}}
+
 </style>
 </head>
 
@@ -1211,17 +1230,30 @@ button.share-btn.copied{
   </section>
 </main>
 
-<footer class="footer">
-  <nav class="footer-nav">
-    <a href="services.html">Services</a>
-    <a href="about.html">About</a>
-    <a href="blog.html">Blog</a>
-    <a href="client-portal.html">Client Portal</a>
-    <a href="consultant-portal.html">Consultant Portal</a>
-  </nav>
-
-  <div class="footer-bottom">
-    © 2026 CyberBench. All rights reserved.
+<footer class="cb-site-footer" aria-label="CyberBench footer">
+  <div class="cb-footer-inner">
+    <div class="cb-footer-grid">
+      <div class="cb-footer-brand">
+        <a href="index.html" class="cb-footer-logo" aria-label="CyberBench home">
+          <svg width="29" height="29" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2.5 27 7v10c0 6-5 10-11 13C10 27 5 23 5 17V7L16 2.5Z" fill="#12334a" stroke="#36a5dc" stroke-width="1"/><text x="16" y="19" text-anchor="middle" fill="#b0e6ff" font-family="Arial,sans-serif" font-size="10" font-weight="700">CB</text></svg>
+          <span>Cyber<span>Bench</span></span>
+        </a>
+        <p>Execution-driven cybersecurity for modern SMBs. Ticket-first, specialist-matched, outcome-documented.</p>
+      </div>
+      <nav class="cb-footer-column" aria-label="Services"><h2>SERVICES</h2>
+        <a href="services.html">SOC &amp; SIEM</a>
+        <a href="services.html">Incident Response</a>
+        <a href="services.html">Compliance</a>
+        <a href="services.html">Immutable Backups</a>
+      </nav>
+      <nav class="cb-footer-column" aria-label="Company"><h2>COMPANY</h2>
+        <a href="about.html">About</a><a href="blog.html">Blog</a><a href="consultant-portal.html">Consultants</a>
+      </nav>
+      <nav class="cb-footer-column" aria-label="Platform"><h2>PLATFORM</h2>
+        <a href="client-portal.html">Client Portal</a><a href="submit-ticket.html">Submit Ticket</a><a href="submit-ticket.html">Support</a>
+      </nav>
+    </div>
+    <div class="cb-footer-bottom"><span>© 2026 CyberBench. All rights reserved.</span><nav aria-label="Legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav></div>
   </div>
 </footer>
 
